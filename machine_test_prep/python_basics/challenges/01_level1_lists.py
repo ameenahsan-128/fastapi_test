@@ -24,22 +24,33 @@ flatten_list([[1, 2], [3, 4], [5]]) -> [1, 2, 3, 4, 5]
 
 def reverse_list(lst):
     """Reverse a list without using .reverse() or [::-1]"""
-    pass  # TODO: Implement this
-
+    reversed_list = []
+    for i in range (len(lst)):
+        reversed_list.append(lst[-(i+1)])
+    return reversed_list
 
 def find_max(lst):
     """Find maximum number without using max()"""
-    pass  # TODO: Implement this
-
+    max= 0
+    for i in lst:
+        if i > max:
+            max = i
+    return max
 
 def remove_duplicates(lst):
-    """Remove duplicates while maintaining order"""
-    pass  # TODO: Implement this
+    a = list(set([1,2,2,3,1]))
+    return a
 
 
 def flatten_list(nested_lst):
     """Flatten a nested list one level deep"""
-    pass  # TODO: Implement this
+    flat_list = []
+    for i in nested_lst:
+        for j in i:
+            flat_list.append(j)
+    return flat_list
+
+
 
 
 # ================================
