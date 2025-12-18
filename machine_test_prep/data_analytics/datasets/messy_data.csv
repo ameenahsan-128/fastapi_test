@@ -1,0 +1,8 @@
+name,age,email,salary
+John,25.0,john@email.com,50000
+Jane,30.0,jane@email,60000
+,35.0,bob@email.com,70000
+Bob,,bob@email.com,80000
+Alice,28.0,alice@email.com,ninety
+Charlie,45.0,charlie@email.com,100000
+John,25.0,john@email.com,50000

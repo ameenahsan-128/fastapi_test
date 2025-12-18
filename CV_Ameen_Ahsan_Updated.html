@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ameen Ahsan N - CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: white;
+            padding: 20px 30px;
+            max-width: 210mm;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 15px;
+            padding-bottom: 12px;
+            border-bottom: 3px solid #2c3e50;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            color: #2c3e50;
+            margin-bottom: 6px;
+            letter-spacing: 1px;
+        }
+
+        .contact-info {
+            font-size: 11px;
+            color: #555;
+        }
+
+        .contact-info a {
+            color: #2980b9;
+            text-decoration: none;
+        }
+
+        .section {
+            margin-bottom: 18px;
+        }
+
+        .section-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #2c3e50;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            padding-bottom: 4px;
+            border-bottom: 2px solid #3498db;
+            letter-spacing: 0.5px;
+        }
+
+        .summary {
+            font-size: 12px;
+            text-align: justify;
+            line-height: 1.6;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 6px;
+            font-size: 11px;
+        }
+
+        .skill-item {
+            display: flex;
+        }
+
+        .skill-label {
+            font-weight: bold;
+            min-width: 180px;
+            color: #2c3e50;
+        }
+
+        .skill-content {
+            flex: 1;
+        }
+
+        .experience-item,
+        .project-item {
+            margin-bottom: 12px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 13px;
+            color: #2c3e50;
+            margin-bottom: 3px;
+        }
+
+        .job-date {
+            font-size: 11px;
+            color: #7f8c8d;
+            font-style: italic;
+        }
+
+        .company-name {
+            font-size: 12px;
+            color: #555;
+            margin-bottom: 5px;
+        }
+
+        .project-name {
+            font-weight: bold;
+            font-size: 12px;
+            color: #2980b9;
+            margin-bottom: 5px;
+        }
+
+        ul {
+            margin-left: 20px;
+            font-size: 12px;
+        }
+
+        li {
+            margin-bottom: 5px;
+            line-height: 1.5;
+        }
+
+        @page {
+            size: A4;
+            margin: 15mm 20mm;
+        }
+
+        @media print {
+            .page-break {
+                page-break-before: always;
+            }
+        }
+
+        @media screen {
+            .page-break {
+                margin-top: 50px;
+                border-top: 1px dashed #ccc;
+                padding-top: 20px;
+                position: relative;
+            }
+
+            .page-break::before {
+                content: 'Page 2';
+                position: absolute;
+                top: -12px;
+                left: 50%;
+                transform: translateX(-50%);
+                background: white;
+                padding: 0 10px;
+                color: #999;
+                font-size: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>AMEEN AHSAN N</h1>
+        <div class="contact-info">
+            <strong>Email:</strong> ameenahsan128@gmail.com |
+            <strong>Phone:</strong> +91-6238169232 |
+            <strong>GitHub:</strong> <a href="https://github.com/ameenahsan-128">github.com/ameenahsan-128</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Summary</div>
+        <p class="summary">
+            Full-Stack Developer contributing to <strong>Eduvocate</strong>, architecting a high-performance EdTech
+            platform designed for massive scalability. Focused on <strong>System Design & Architecture</strong> to
+            orchestrate robust, production-grade solutions. Specialized in utilizing <strong>Claude
+                (Opus/Sonnet)</strong> for <strong>Agentic & Event-Driven</strong> coding assistance, enabling extensive
+            prototyping and rapid implementation of complex microservices. Proficient in
+            <strong>Python/FastAPI/Nameko</strong> with foundational <strong>DevOps</strong> skills (Linux/Docker),
+            demonstrating
+            a strong aptitude for rapidly mastering new infrastructure technologies through AI-accelerated workflows.
+        </p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Technical Skills</div>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; font-size: 10px;">
+            <!-- Row 1 -->
+            <div>
+                <div
+                    style="font-weight: 700; color: #34495e; border-bottom: 1px solid #eee; margin-bottom: 4px; padding-bottom: 2px;">
+                    Core Stack</div>
+                <div style="line-height: 1.4;">Python, FastAPI, Nameko, Next.js, React, Node.js</div>
+            </div>
+            <div>
+                <div
+                    style="font-weight: 700; color: #34495e; border-bottom: 1px solid #eee; margin-bottom: 4px; padding-bottom: 2px;">
+                    Cloud & DevOps</div>
+                <div style="line-height: 1.4;">AWS (S3/EC2/Lambda), Vercel (Edge/CDN), Docker (Ephemeral Containers),
+                    Linux Hosting (SSH/Deployments), DNS Mgmt</div>
+            </div>
+            <div>
+                <div
+                    style="font-weight: 700; color: #34495e; border-bottom: 1px solid #eee; margin-bottom: 4px; padding-bottom: 2px;">
+                    AI Engineering</div>
+                <div style="line-height: 1.4;">Claude (Opus/Sonnet), Rapid Prototyping (LLM Agents), Agentic Workflows,
+                    RAG Pipelines</div>
+            </div>
+
+            <!-- Row 2 -->
+            <div>
+                <div
+                    style="font-weight: 700; color: #34495e; border-bottom: 1px solid #eee; margin-bottom: 4px; padding-bottom: 2px;">
+                    Data & Eventing</div>
+                <div style="line-height: 1.4;">MongoDB, Redis, RabbitMQ (AMQP), SQL (Basic), Apache Storm (Basic)</div>
+            </div>
+            <div>
+                <div
+                    style="font-weight: 700; color: #34495e; border-bottom: 1px solid #eee; margin-bottom: 4px; padding-bottom: 2px;">
+                    Architecture</div>
+                <div style="line-height: 1.4;">Microservices, Event-Driven (EDA), Distributed Systems, REST/RPC</div>
+            </div>
+            <div>
+                <div
+                    style="font-weight: 700; color: #34495e; border-bottom: 1px solid #eee; margin-bottom: 4px; padding-bottom: 2px;">
+                    Tools & Platform</div>
+                <div style="line-height: 1.4;">Git, Managed Hosting Platforms</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Certifications & Training</div>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <div class="skill-label">Big Data Analytics & Full-Stack:</div>
+                <div class="skill-content">Comprehensive training in Big Data technologies (Apache Storm, Spark, Kafka,
+                    HDFS), Full-Stack Development (Next.js, FastAPI), Microservices Architecture, RabbitMQ, and Linux
+                    Server Hosting at Gofreelabs.</div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-label">Internship (1.5+ Years):</div>
+                <div class="skill-content">Hands-on internship at Gofreelabs focusing on REST API development, FastAPI
+                    microservices, Django framework, ORM design patterns, and backend architecture.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Professional Experience</div>
+
+        <div class="experience-item">
+            <div class="job-header">
+                <div class="job-title">Software Developer (Big Data & Full-Stack)</div>
+                <div class="job-date">Jan 2023 – Present</div>
+            </div>
+            <div class="company-name">Gofreelab Technologies</div>
+            <div class="project-name">Eduvocate Learning Platform</div>
+            <ul>
+                <li><strong>Microservices Architecture:</strong> Architected a high-performance distributed system using
+                    <strong>Python (FastAPI/Nameko)</strong>, featuring a centralized API Gateway and event-driven
+                    communication for loose coupling.
+                </li>
+                <li><strong>Smart Recommendation Engine:</strong> Engineered a multi-dimensional Recommendation Engine
+                    utilizing a hybrid scoring algorithm (40% proficiency / 30% interest weight) to deliver personalized
+                    <strong>Course, Mentor, and Job Placement</strong> suggestions.
+                </li>
+                <li><strong>Adaptive Learning Paths:</strong> Designed a dynamic Learning Path service integrated with
+                    <strong>Sanity CMS</strong>, implementing recursive progress tracking, "next-milestone" calculation,
+                    and prerequisite-based content unlocking logic.
+                </li>
+                <li><strong>Mentorship Lifecycle System:</strong> Built a robust Association API handling RPC-based
+                    handshake workflows (Request/Accept/Reject) with functioning <strong>inactivity detection
+                        jobs</strong> and automated event-driven state synchronization.</li>
+                <li><strong>Virtual Classrooms:</strong> Implemented a <strong>multi-tenant Classroom
+                        microservice</strong> enforcing strict Institute-level data isolation, supporting granular role
+                    management (Admin/Teacher/Student) and real-time member updates.</li>
+                <li><strong>Event-Driven Orchestration:</strong> Implemented comprehensive event flows (e.g.,
+                    <code>OrderPaidEvent</code>, <code>ClassroomCreated</code>) to automate downstream provisioning,
+                    notifications, and cross-service activity logging.
+                </li>
+                <li><strong>Advanced Security & RBAC:</strong> Integrated a high-performance, <strong>bitmap-based
+                        Permission system</strong> within the authentication layer to enforce fine-grained access
+                    control across all distributed services and plugins.</li>
+                <li><strong>Frontend Performance:</strong> Built a responsive <strong>Next.js</strong> architecture
+                    leveraging <strong>RTK Query</strong> for efficient caching, optimistic UI updates, and seamless
+                    state management across complex student dashboards.</li>
+                <li><strong>AI & Personalization:</strong> Integrated psychometric test data flows to drive the AI
+                    recommendation engine, creating tailored career trajectories for students based on assessment
+                    results.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section page-break">
+        <div class="section-title">Projects</div>
+
+        <div class="project-item">
+            <div class="job-header">
+                <div class="project-name">Real-Time Big Data Pipeline (Storm & Spark)</div>
+                <div class="job-date">Jan 2025 – Mar 2025</div>
+            </div>
+            <ul>
+                <li><strong>Stream Processing Topology:</strong> Engineered a Python-based Apache Storm topology using
+                    <strong>Streamparse</strong> to process high-throughput event logs via <strong>Kafka</strong>.
+                </li>
+                <li><strong>Hybrid Compute Orchestration:</strong> Developed custom Bolts
+                    (<code>SparkExecutionBolt</code>) to trigger asynchronous <strong>PySpark</strong> jobs for Named
+                    Entity Recognition (Email Extraction).</li>
+                <li><strong>Data Lake Integration:</strong> Automated ETL workflows consisting of HDFS ingestion,
+                    regex-based transformation, and JSON output storage via <strong>WebHDFS</strong>.</li>
+                <li><strong>Infrastructure:</strong> Containerized the pipeline using Docker and optimized HDFS/Spark
+                    configurations for local cluster execution.</li>
+            </ul>
+        </div>
+
+        <div class="project-item">
+            <div class="job-header">
+                <div class="project-name">Deep Reinforcement Learning Trading Agent (EUR/USD)</div>
+                <div class="job-date">Sep 2025 – Dec 2025</div>
+            </div>
+            <ul>
+                <li>Built a PPO-based algorithmic trading agent with auxiliary tasks and multi-scale autoencoders.</li>
+                <li>Implemented custom trading environment with realistic PnL, slippage, and transaction costs.</li>
+                <li>Integrated advanced risk management including drawdown control and Kelly sizing.</li>
+                <li><strong>Leveraged LLM-assisted development workflows</strong> to rapidly prototype complex RL
+                    architectures and mathematical models.</li>
+            </ul>
+        </div>
+
+        <div class="project-item">
+            <div class="job-header">
+                <div class="project-name">AI-Powered Psychometric Career Assessment Engine</div>
+                <div class="job-date">Sep 2025 – Dec 2025</div>
+            </div>
+            <ul>
+                <li>Developed adaptive assessment platform using Next.js and FastAPI.</li>
+                <li>Integrated LLM-based dynamic question generation and behavioral analysis.</li>
+                <li>Implemented asynchronous AI inference and session state management.</li>
+                <li><strong>Utilized Agentic AI assistance</strong> to accelerate full-stack implementation, focusing on
+                    system orchestration over manual coding.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Education</div>
+
+        <div class="experience-item">
+            <div class="job-header">
+                <div class="job-title">Master’s Degree – Library & Information Science</div>
+                <div class="job-date">2019 – 2021</div>
+            </div>
+            <div class="company-name">Pondicherry University</div>
+        </div>
+
+        <div class="experience-item">
+            <div class="job-header">
+                <div class="job-title">Bachelor’s Degree – Multimedia & Communication</div>
+                <div class="job-date">2013 – 2016</div>
+            </div>
+            <div class="company-name">Calicut University</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Key Competencies</div>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <div class="skill-label">System Architecture:</div>
+                <div class="skill-content">Designing modular microservices and event-driven systems for high
+                    scalability.</div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-label">Rapid Prototyping:</div>
+                <div class="skill-content">Expert in using Agentic AI workflows to rapidly prototype and implement
+                    complex systems.</div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-label">Product Engineering:</div>
+                <div class="skill-content">Building user-centric platforms (e.g., Eduvocate) focusing on reliability and
+                    engagement.</div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-label">Quantitative Analysis:</div>
+                <div class="skill-content">Developing algorithmic models for financial trading and psychometric
+                    assessments.</div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-label">Rapid Adaptability:</div>
+                <div class="skill-content">Quickly mastering new tools (Linux, Docker) and deploying them in production
+                    environments.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Interests</div>
+        <p class="summary">
+            <strong>Algorithmic Trading:</strong> Researching RL-based strategies for forex markets.<br>
+            <strong>Generative AI:</strong> Exploring agentic workflows and LLM orchestration.<br>
+            <strong>System Design:</strong> Studying large-scale distributed architectures and patterns.
+        </p>
+    </div>
+
+</body>
+
+</html>
