@@ -31,25 +31,33 @@ def reverse_list(lst):
 
 def find_max(lst):
     """Find maximum number without using max()"""
-    max= 0
-    for i in lst:
-        if i > max:
-            max = i
-    return max
+    if not lst:
+        return None
+
+    max_val = lst[0]
+    for i in lst[1:]:
+        if i > max_val:
+            max_val = i
+    return max_val
 
 def remove_duplicates(lst):
-    a = list(set([1,2,2,3,1]))
-    return a
+    """Remove duplicates while maintaining original order"""
+    seen = set()
+    result = []
+    for item in lst:
+        if item not in seen:
+            seen.add(item)
+            result.append(item)
+    return result
 
 
 def flatten_list(nested_lst):
     """Flatten a nested list one level deep"""
     flat_list = []
     for i in nested_lst:
-        for j in i:
-            flat_list.append(j)
+        for k in i:
+            flat_list.append(k)
     return flat_list
-
 
 
 

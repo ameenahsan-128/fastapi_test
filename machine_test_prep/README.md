@@ -1,48 +1,83 @@
 # Machine Test Preparation System 🚀
 
-**Goal**: Build muscle memory and coding fluency for Python, Flask, FastAPI, and Django machine tests.
+**Goal**: Build muscle memory and coding fluency for Python, Flask, FastAPI, Django, and Data Practice.
 
-## 📋 How to Use This System
+---
 
-### 1. **Daily Practice Routine** (Recommended)
-- **Week 1-2**: Python Basics (30 min/day)
-- **Week 3-4**: Flask (45 min/day)
-- **Week 5-6**: FastAPI (45 min/day)
-- **Week 7-8**: Django (60 min/day)
+## 🚀 Quick Start (Do This NOW!)
 
-### 2. **Practice Rules** (CRITICAL!)
-- ⏱️ **Set a timer** - Simulate real test conditions
-- 🚫 **No looking at solutions** until you've attempted
-- 💻 **Type everything** - No copy-paste
-- ✅ **Test your code** - Make sure it runs
-- 📝 **Track progress** - Mark completed challenges
+1. **Open your first challenge**:
+   ```bash
+   cd /home/expertz/test/machine_test_prep
+   code python_basics/challenges/01_level1_lists.py
+   ```
 
-### 3. **Difficulty Levels**
-- 🟢 **Level 1**: Basic syntax and concepts (5-10 min each)
-- 🟡 **Level 2**: Intermediate patterns (10-20 min each)
-- 🔴 **Level 3**: Advanced/Real interview questions (20-30 min each)
+2. **Set a 10-minute timer** and start coding
+
+3. **Run the test**:
+   ```bash
+   python -m pytest python_basics/tests/test_01.py
+   ```
+
+4. **Track your progress** in `PROGRESS.md`
+
+---
 
 ## 📁 Directory Structure
 
 ```
 machine_test_prep/
-├── python_basics/
-│   ├── challenges/     # Your practice files (write code here)
-│   ├── solutions/      # Reference solutions (check after attempting)
-│   └── tests/          # Automated tests to verify your code
-├── flask/
-│   ├── challenges/
-│   ├── solutions/
-│   └── tests/
-├── fastapi/
-│   ├── challenges/
-│   ├── solutions/
-│   └── tests/
-└── django/
-    ├── challenges/
-    ├── solutions/
-    └── tests/
+├── python_basics/      # 14 challenges
+├── flask/              # 3 challenges
+├── fastapi/            # 2 challenges
+├── django/             # 3 challenges
+├── data_practice/      # SQL, Pandas, Spark, Airflow
+├── PROGRESS.md         # Track your progress here
+└── CHEATSHEET.md       # Quick reference
 ```
+
+---
+
+## 📋 Practice Rules (CRITICAL!)
+
+- ⏱️ **Set a timer** - Simulate real test conditions
+- 🚫 **No looking at solutions** until you've attempted
+- 💻 **Type everything** - No copy-paste
+- ✅ **Test your code** - Make sure it runs
+- 📝 **Track progress** - Update PROGRESS.md daily
+
+---
+
+## 🎯 Learning Paths
+
+### Path 1: Backend Focus (30 days)
+- **Week 1-2**: Python Basics (30 min/day)
+- **Week 3-4**: Flask + FastAPI (45 min/day)
+- **Week 5-6**: Django (60 min/day)
+- **Week 7-8**: Data Practice (SQL, Pandas)
+
+### Path 2: Full Stack (60 days)
+- Everything from Path 1, PLUS:
+- **Week 9-10**: Advanced data engineering (Spark, Airflow)
+- **Week 11-12**: Integration projects
+
+---
+
+## 📊 What's Included
+
+### Coding Challenges (22 total)
+- **Python**: 14 challenges (lists, dicts, OOP, algorithms)
+- **Flask**: 3 challenges (API, database, production)
+- **FastAPI**: 2 challenges (CRUD, async)
+- **Django**: 3 challenges (models, DRF, auth)
+
+### Data Practice
+- **SQL**: 50+ practice queries
+- **Pandas**: 15 exercises with datasets
+- **Spark Streaming**: Real-time pipeline exercises
+- **Airflow**: Workflow orchestration DAGs
+
+---
 
 ## 🎯 Machine Test Common Patterns
 
@@ -51,32 +86,30 @@ machine_test_prep/
 2. **Flask**: REST APIs, routing, request handling, database integration
 3. **FastAPI**: Pydantic models, async endpoints, dependency injection
 4. **Django**: Models, views, serializers, authentication
+5. **Data**: SQL queries, Pandas transformations, pipeline design
 
-## 📊 Progress Tracking
-
-Create a file `progress.md` and mark your completion:
-```markdown
-## Python Basics
-- [x] Challenge 01: List Operations
-- [ ] Challenge 02: Dictionary Manipulation
-...
-```
+---
 
 ## 🔥 Pro Tips
 
-1. **Start with pen and paper** - Plan before coding
-2. **Focus on common patterns** - 80% of tests use 20% of concepts
-3. **Time yourself strictly** - Build speed gradually
-4. **Review mistakes** - Learn from errors
-5. **Repeat failed challenges** - Until you can do them without looking
+1. **Repeat, repeat, repeat** - Do each challenge 3-5 times
+2. **Time yourself strictly** - Build speed gradually
+3. **No peeking** - Resist looking at solutions
+4. **Understand patterns** - Don't memorize exact code
+5. **Track mistakes** - Learn from errors
 
-## 🚀 Getting Started
+---
 
-1. Start with `python_basics/challenges/01_level1_lists.py`
-2. Read the challenge description
-3. Set a 10-minute timer
-4. Write your solution
-5. Run the test: `python -m pytest python_basics/tests/test_01.py`
-6. If stuck after timer, check `python_basics/solutions/01_level1_lists.py`
+## 📈 Progress Tracking
+
+Open `PROGRESS.md` and update after each practice session:
+- Mark completed challenges
+- Record your best times
+- Note patterns you struggle with
+- Track daily practice
+
+---
 
 **Remember**: The goal is to write code WITHOUT looking things up, just like in a real machine test!
+
+**Start NOW**: Open `python_basics/challenges/01_level1_lists.py` and GO! 🚀

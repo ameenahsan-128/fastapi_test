@@ -3,10 +3,20 @@ Test suite for Challenge 01: List Operations
 Run with: python -m pytest python_basics/tests/test_01.py -v
 """
 
-import sys
-sys.path.insert(0, '../challenges')
+import importlib.util
+import os
 
-from challenges.01_level1_lists import reverse_list, find_max, remove_duplicates, flatten_list
+# Load the challenge module by file path (module file starts with a digit so
+# importing by dotted name isn't valid); this keeps tests portable.
+module_path = os.path.join(os.path.dirname(__file__), '..', 'challenges', '01_level1_lists.py')
+spec = importlib.util.spec_from_file_location("level1_lists", os.path.abspath(module_path))
+module = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(module)
+
+reverse_list = module.reverse_list
+find_max = module.find_max
+remove_duplicates = module.remove_duplicates
+flatten_list = module.flatten_list
 
 
 def test_reverse_list():

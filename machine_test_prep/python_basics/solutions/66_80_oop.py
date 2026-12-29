@@ -1,96 +1,252 @@
 """
-Solutions: Object-Oriented Programming
+Solutions: OOP Patterns & Classes
 """
 
-# NOTE: These are basic implementations. Study and understand them!
+# NOTE: These are reference implementations. Study and understand them!
 
-def Stack(*args):
-    """TODO: Implement Stack class (push, pop, peek, is_empty)"""
-    # Implementation here
-    pass
+def create_person_class(*args):
+    """Create a Person class with name and age"""
+    class Person:
+        def __init__(self, name, age):
+            self.name = name
+            self.age = age
+        
+        def introduce(self):
+            return f"Hi, I'm {self.name} and I'm {self.age} years old"
+    
+    return Person
 
+def create_counter_class(*args):
+    """Create a Counter class"""
+    class Counter:
+        def __init__(self):
+            self.count = 0
+        
+        def increment(self):
+            self.count += 1
+        
+        def get_count(self):
+            return self.count
+    
+    return Counter
 
-def Queue(*args):
-    """TODO: Implement Queue class (enqueue, dequeue, is_empty)"""
-    # Implementation here
-    pass
+def create_rectangle_class(*args):
+    """Create Rectangle class with area and perimeter methods"""
+    class Rectangle:
+        def __init__(self, width, height):
+            self.width = width
+            self.height = height
+        
+        def area(self):
+            return self.width * self.height
+        
+        def perimeter(self):
+            return 2 * (self.width + self.height)
+    
+    return Rectangle
 
+def create_bank_account(*args):
+    """Create BankAccount with deposit/withdraw"""
+    class BankAccount:
+        def __init__(self, balance=0):
+            self.balance = balance
+        
+        def deposit(self, amount):
+            self.balance += amount
+        
+        def withdraw(self, amount):
+            if amount <= self.balance:
+                self.balance -= amount
+                return True
+            return False
+        
+        def get_balance(self):
+            return self.balance
+    
+    return BankAccount
 
-def LinkedListNode(*args):
-    """TODO: Implement singly linked list"""
-    # Implementation here
-    pass
+def create_student_class(*args):
+    """Create Student class with grades"""
+    class Student:
+        def __init__(self, name):
+            self.name = name
+            self.grades = []
+        
+        def add_grade(self, grade):
+            self.grades.append(grade)
+        
+        def average(self):
+            if not self.grades:
+                return 0
+            return sum(self.grades) / len(self.grades)
+    
+    return Student
 
+def create_stack_class(*args):
+    """Create Stack data structure"""
+    class Stack:
+        def __init__(self):
+            self.items = []
+        
+        def push(self, item):
+            self.items.append(item)
+        
+        def pop(self):
+            if self.items:
+                return self.items.pop()
+            return None
+        
+        def peek(self):
+            if self.items:
+                return self.items[-1]
+            return None
+        
+        def is_empty(self):
+            return len(self.items) == 0
+    
+    return Stack
 
-def BinaryTreeNode(*args):
-    """TODO: Implement binary tree node"""
-    # Implementation here
-    pass
+def create_queue_class(*args):
+    """Create Queue data structure"""
+    class Queue:
+        def __init__(self):
+            self.items = []
+        
+        def enqueue(self, item):
+            self.items.append(item)
+        
+        def dequeue(self):
+            if self.items:
+                return self.items.pop(0)
+            return None
+        
+        def is_empty(self):
+            return len(self.items) == 0
+    
+    return Queue
 
+def create_inheritance_example(*args):
+    """Create Animal and Dog classes (inheritance)"""
+    class Animal:
+        def __init__(self, name):
+            self.name = name
+        
+        def speak(self):
+            return "Some sound"
+    
+    class Dog(Animal):
+        def speak(self):
+            return "Woof!"
+    
+    return Animal, Dog
 
-def Animal_Dog(*args):
-    """TODO: Inheritance example (Animal -> Dog)"""
-    # Implementation here
-    pass
+def create_property_example(*args):
+    """Create class with @property decorator"""
+    class Circle:
+        def __init__(self, radius):
+            self._radius = radius
+        
+        @property
+        def radius(self):
+            return self._radius
+        
+        @radius.setter
+        def radius(self, value):
+            if value > 0:
+                self._radius = value
+        
+        @property
+        def area(self):
+            return 3.14159 * self._radius ** 2
+    
+    return Circle
 
+def create_static_method_example(*args):
+    """Create class with static method"""
+    class MathUtils:
+        @staticmethod
+        def add(a, b):
+            return a + b
+        
+        @staticmethod
+        def multiply(a, b):
+            return a * b
+    
+    return MathUtils
 
-def Shape_Circle(*args):
-    """TODO: Polymorphism example (Shape -> Circle)"""
-    # Implementation here
-    pass
+def create_class_method_example(*args):
+    """Create class with class method"""
+    class Person:
+        count = 0
+        
+        def __init__(self, name):
+            self.name = name
+            Person.count += 1
+        
+        @classmethod
+        def get_count(cls):
+            return cls.count
+    
+    return Person
 
+def create_magic_methods_example(*args):
+    """Create class with __str__ and __repr__"""
+    class Book:
+        def __init__(self, title, author):
+            self.title = title
+            self.author = author
+        
+        def __str__(self):
+            return f"{self.title} by {self.author}"
+        
+        def __repr__(self):
+            return f"Book('{self.title}', '{self.author}')"
+    
+    return Book
 
-def BankAccount(*args):
-    """TODO: Encapsulation example with private attributes"""
-    # Implementation here
-    pass
+def create_context_manager(*args):
+    """Create context manager class"""
+    class FileManager:
+        def __init__(self, filename):
+            self.filename = filename
+            self.file = None
+        
+        def __enter__(self):
+            self.file = open(self.filename, 'w')
+            return self.file
+        
+        def __exit__(self, exc_type, exc_val, exc_tb):
+            if self.file:
+                self.file.close()
+    
+    return FileManager
 
+def create_iterator_class(*args):
+    """Create custom iterator"""
+    class Counter:
+        def __init__(self, max_num):
+            self.max_num = max_num
+            self.current = 0
+        
+        def __iter__(self):
+            return self
+        
+        def __next__(self):
+            if self.current < self.max_num:
+                self.current += 1
+                return self.current
+            raise StopIteration
+    
+    return Counter
 
-def AbstractShape(*args):
-    """TODO: Abstract base class example"""
-    # Implementation here
-    pass
-
-
-def Person_property(*args):
-    """TODO: Use @property decorator"""
-    # Implementation here
-    pass
-
-
-def MathUtils_static(*args):
-    """TODO: Static method example"""
-    # Implementation here
-    pass
-
-
-def Employee_class_method(*args):
-    """TODO: Class method example"""
-    # Implementation here
-    pass
-
-
-def Vector_magic(*args):
-    """TODO: Magic methods (__add__, __str__, etc)"""
-    # Implementation here
-    pass
-
-
-def FileManager_context(*args):
-    """TODO: Context manager (__enter__, __exit__)"""
-    # Implementation here
-    pass
-
-
-def Counter_iterator(*args):
-    """TODO: Iterator class (__iter__, __next__)"""
-    # Implementation here
-    pass
-
-
-def Singleton(*args):
-    """TODO: Singleton pattern implementation"""
-    # Implementation here
-    pass
-
-
+def create_singleton_pattern(*args):
+    """Create Singleton pattern"""
+    class Singleton:
+        _instance = None
+        
+        def __new__(cls):
+            if cls._instance is None:
+                cls._instance = super().__new__(cls)
+            return cls._instance
+    
+    return Singleton

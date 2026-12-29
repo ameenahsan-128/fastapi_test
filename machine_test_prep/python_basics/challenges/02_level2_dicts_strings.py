@@ -20,23 +20,54 @@ is_anagram("listen", "silent") -> True
 
 def word_frequency(text):
     """Count frequency of each word (case-insensitive)"""
-    pass  # TODO: Implement this
+    text= text.lower().strip().split()
+    print(text)
+    freq = {}
+    for i in text:
+        freq[i]= text.count(i)
+    return freq    
+    
 
 
 def merge_dicts(dict1, dict2):
     """Merge two dictionaries, summing values for common keys"""
-    pass  # TODO: Implement this
+    merged_dict = dict1.copy()
+    
+    for key,value in dict2.items():
+        if key in merged_dict:
+            merged_dict[key]=merged_dict[key]+value
+        else:
+            merged_dict[key]=value
+    return merged_dict
+
 
 
 def group_by_length(words):
     """Group words by their length"""
-    pass  # TODO: Implement this
+    grouped={}
+    for word in words:
+        if len(word) not in grouped:
+            grouped[len(word)]=[]
+        grouped[len(word)].append(word)
+    return grouped
 
 
 def is_anagram(str1, str2):
     """Check if two strings are anagrams"""
-    pass  # TODO: Implement this
+    counter1 = {}
+    counter2 = {}
+    for ch in str1:
+        if ch in counter1:
+            counter1[ch]+=1
+        else:
+            counter1[ch]=1
+    for ch in str2:
+        if ch in counter2:
+            counter2[ch]+=1
+        else:
+            counter2[ch]=1
 
+    return counter1==counter2
 
 if __name__ == "__main__":
     print("Testing word_frequency:", word_frequency("Hello world hello"))
